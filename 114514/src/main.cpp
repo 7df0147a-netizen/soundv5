@@ -1,7 +1,7 @@
 /*----------------------------------------------------------------------------*/
 /*                                                                            */
 /*    Module:       main.cpp                                                  */
-/*    Author:       Codex                                                     */
+/*    Author:       Sing                                                     */
 /*    Created:      30 March 2026                                             */
 /*    Description:  VEXcode competition entrypoint                            */
 /*                                                                            */
